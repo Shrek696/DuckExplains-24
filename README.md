@@ -131,6 +131,7 @@ The lessons do not collect your information.
   Trojans, ransomware and spyware
 - [Part 23](https://shrek696.github.io/DuckExplains-23/): strong passwords,
   password reuse, passphrases, password managers and MFA
+- [Part 25](https://shrek696.github.io/DuckExplains-25/): firewalls, network traffic, ports, rules and traffic directions
 
 ---
 
